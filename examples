@@ -456,18 +456,3 @@ class PizzaBuilder:
             vegetable_topping=self._vegetable_topping,
             cheese_topping=self._cheese_topping,
         )
-
-
-def create_classic_pizza():
-    return (
-        Pizza.builder()
-        .set_size("big")
-        .set_dough("thin")
-        .set_sauce("tomato")
-        .set_vegetable_topping("basil")
-        .set_cheese_topping("mozzarella")
-        .get_pizza()
-    )
-
-
-
