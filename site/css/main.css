@@ -1,29 +1,15 @@
-.notifications {
-  width: 500px;
-  height: 500px;
-  padding: 1rem;
-  overflow-y: auto;
+.background-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 
-  background: #fff;
-  border: 1px solid rgb(98 105 118 / 16%);
-  box-shadow: rgb(30 41 59 / 4%) 0 2px 4px 0;
-}
+  width: 300px;
+  height: 200px;
 
-.notifications-item {
-  padding: 1rem 0;
+  color: #e1bee6;
+  font-weight: bold;
+  font-size: 24px;
 
-  border-bottom: 1px solid rgb(98 105 118 / 16%);
-}
-
-.notifications-item:last-child {
-  padding-bottom: 0;
-
-  border: none;
-}
-
-.notifications-item h3 {
-  margin: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  background: url("../assets/background.png") center / cover no-repeat;
 }
